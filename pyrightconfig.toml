@@ -1,0 +1,6 @@
+{
+  "reportOptionalMemberAccess": false,
+  "reportUndefinedVariable": false,
+  "reportGeneralTypeIssues": false
+
+}
